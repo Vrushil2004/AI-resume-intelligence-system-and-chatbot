@@ -1,0 +1,16 @@
+myenv/
+
+__pycache__/
+*.pyc
+
+.env
+
+.ipynb_checkpoints/
+
+data/resumes/
+data/job_descriptions/
+data/processed/
+
+models/embeddings/
+
+logs/
